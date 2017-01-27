@@ -19,11 +19,10 @@ var builder = new ParameterParserBuilder();
 With a builder instance, the next step is to tell it about which parameters you expect to see on the command-line.
 Each parameter is associated with an object identifier.
 The identifier may be any `System.Object`, you may use strings, enumeration constants or any other object of your choice.
-There are three methods on the builder, provided for registering parameters:
+There are two methods on the builder, provided for registering parameters:
 
 * `AddFlag`
 * `AddValue`
-* `RemainingArguments`
 
 Please read the corresponding wiki page for an in-depth look at [[what flags & value parameters, as well as remaining arguments mean|Parameter types]].
 
